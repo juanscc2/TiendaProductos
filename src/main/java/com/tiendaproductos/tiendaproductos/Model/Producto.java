@@ -6,8 +6,8 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Entity
 @Data
@@ -17,11 +17,12 @@ import lombok.Data;
 public class Producto {
     @Id
     @GeneratedValue(strategy=GenerationType.IDENTITY)
-    public int productId;
+    public int id;
 
-    @Column(name="name")
-    public String name;
+    @Column(name="nombre")
+    public String nombre;
 
     @Column(name="stock")
     public int stock;
 }
+
